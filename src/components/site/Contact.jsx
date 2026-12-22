@@ -10,9 +10,9 @@ export default function Contact() {
         <div className="orb orb-b -right-20 top-0 h-[40vw] w-[40vw] bg-[#7fd1ff] opacity-40" aria-hidden />
 
         <div className="relative">
-          <p className="label text-white/70">Thank you for scrolling all the way down.</p>
+          <p className="label text-white/70">Open to junior developer roles &amp; freelance projects.</p>
           <LineReveal
-            lines={["Have an idea?", "Let's collaborate."]}
+            lines={["Have an idea?", "Let's build it."]}
             className="mt-6 text-[12vw] font-semibold leading-[0.9] tracking-[-0.045em] md:text-[8vw]"
           />
 

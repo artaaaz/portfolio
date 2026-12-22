@@ -44,7 +44,7 @@ export default function ProjectsPage() {
     scrollToTarget(0, { immediate: true });
     document.title = "Projects — Erlangga Artha";
     return () => {
-      document.title = "Erlangga Artha — Frontend Developer & UI/UX Designer";
+      document.title = "Erlangga Artha — Junior Full-Stack Developer";
     };
   }, []);
 

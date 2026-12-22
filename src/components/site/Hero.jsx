@@ -32,7 +32,7 @@ export default function Hero() {
   const scale = useTransform(scrollYProgress, [0, 1], [1, reduce ? 1 : 0.92]);
   const fade = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
 
-  const words = ["Designing", "& building", "digital", "experiences."];
+  const words = ["Building", "full-stack", "web", "experiences."];
 
   return (
     <section id="top" ref={ref} className="relative h-[100svh] min-h-[600px] p-2 md:p-3">

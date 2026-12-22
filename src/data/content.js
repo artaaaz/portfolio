@@ -3,7 +3,7 @@
 export const profile = {
   name: "Erlangga Artha",
   short: "artha",
-  roles: ["Frontend Web Development", "UI/UX Design", "Brand Design"],
+  roles: ["Junior Full-Stack Developer", "Laravel · React · Next.js", "UI/UX Design"],
   email: "erlangga.arthaa@gmail.com",
   phone: "088293657753",
   phoneHref: "tel:+6288293657753",
@@ -11,8 +11,8 @@ export const profile = {
   cv: "/image/CV ARTHA.pdf",
   photo: "/image/artha.png",
   intro:
-    "I combine frontend web and graphic design — building responsive interfaces and bold visuals. Clean code, strong graphics, functional digital experiences.",
-  bio: "A multidisciplinary designer exploring the intersection of culture, emotion, and aesthetics. To me, design is more than just aesthetics; it's a tool to tell stories, navigate identities, and find the perfect balance between enduring values and constant change.",
+    "I'm a junior full-stack developer who builds web apps end to end — from the interface in Figma to React frontends and Laravel backends. Clean code, responsive layouts, products that actually work.",
+  bio: "I take web projects from idea to launch: designing the UI, building the frontend, and setting up the backend, database, and deployment. I've shipped booking systems, ordering apps, school portals, and IoT dashboards. I'm currently open to junior developer roles, internships, and freelance web projects.",
 };
 
 export const socials = [
@@ -24,23 +24,23 @@ export const socials = [
 export const services = [
   {
     num: "01",
-    title: "UI/UX Design",
-    text: "User flow, wireframe, design system, dan prototype interaktif di Figma.",
+    title: "Full-Stack Web Apps",
+    text: "Laravel & MySQL apps with login, multiple user roles, admin dashboards, payment gateway, and PDF/Excel reports.",
   },
   {
     num: "02",
-    title: "Web Development",
-    text: "Antarmuka responsif dengan React, Next.js, Tailwind, dan Laravel.",
+    title: "Frontend Development",
+    text: "Fast, responsive interfaces with React, Next.js, Tailwind CSS, and smooth GSAP animations.",
   },
   {
     num: "03",
-    title: "Video Production",
-    text: "Editing dan visual storytelling untuk konten dan dokumentasi.",
+    title: "Landing Pages & Company Profiles",
+    text: "Modern websites for businesses, schools, and events — mobile-first and ready to deploy.",
   },
   {
     num: "04",
-    title: "Editorial Design",
-    text: "Poster, publikasi, social media kit, dan brand identity kit.",
+    title: "UI/UX Design",
+    text: "User flows, wireframes, design systems, and interactive prototypes in Figma before any code is written.",
   },
 ];
 
@@ -67,7 +67,196 @@ export const tools = [
 // `tags` tampil sebagai baris kecil di bawah judul kartu.
 // `color` = warna tema halaman project (logo, tombol gelombang, label, dll.),
 // sesuaikan dengan warna utama tiap project.
+// `badge` = peran saya di project tersebut.
+// Project Nusantara Regas adalah sistem internal: repo-nya private dan
+// gambarnya hanya thumbnail cover (tanpa screenshot/data asli).
 export const projects = [
+  {
+    id: "diagnova",
+    color: "#2563eb",
+    type: "development",
+    title: "Diagnova",
+    subtitle: "Laboratory Information System Website",
+    kicker: "Client project · TBTB Agency",
+    badge: "My role · Full-stack",
+    category: "Full-Stack Web Development",
+    year: "2026",
+    date: "Aug – Dec 2026",
+    tags: ["full-stack", "next.js", "prisma"],
+    image: "/image/diagnova/d-home.jpg",
+    tools: ["Next.js + React", "TypeScript", "Prisma + PostgreSQL", "Tailwind CSS", "GSAP + Lenis", "Zod", "JWT (jose) + bcrypt", "Vercel Blob"],
+    toolsLabel: "Stack",
+    description:
+      "Website resmi Diagnova, platform sistem informasi laboratorium: halaman marketing bilingual (ID/EN) untuk platform, modul, solusi, Nova AI, dan artikel, lengkap dengan form request demo dan dashboard admin untuk mengelola semuanya.",
+    overview:
+      "Dikerjakan untuk client TBTB Agency. Saya memegang sisi full-stack: merancang database dan backend, membangun halaman publik, sekaligus membuat UI dashboard admin.",
+    challenge:
+      "Produk laboratorium punya banyak modul dan istilah teknis, sementara tim marketing perlu bisa mengubah konten, artikel, dan menindaklanjuti lead demo tanpa harus menyentuh kode.",
+    process:
+      "Merancang skema database dengan Prisma (user & role, lead, artikel, CMS section, audit log, serta data demo lab) → API route dengan validasi Zod dan autentikasi JWT → halaman marketing dengan animasi GSAP + Lenis → dashboard admin untuk CMS, artikel, lead, pesanan, user, dan audit log.",
+    solution:
+      "Pengunjung bisa menjelajahi platform, modul, dan solusi per tipe fasilitas kesehatan, lalu menjadwalkan demo lewat form. Lead masuk ke dashboard admin, dan konten homepage, menu, serta artikel dapat diubah langsung dari CMS.",
+    result:
+      "Website yang tampil profesional di desktop maupun HP, dengan konten yang sepenuhnya bisa dikelola tim client sendiri dari dashboard admin.",
+    deliverablesLabel: "Features",
+    deliverables: [
+      "Bilingual ID / EN",
+      "Platform & module pages",
+      "Nova AI pages",
+      "Request demo form",
+      "Lead management",
+      "Homepage CMS",
+      "Article management",
+      "Role-based admin",
+      "Audit log",
+    ],
+    links: [
+      { href: "https://website-diagnova.vercel.app/", label: "Visit website" },
+      { href: "https://github.com/TBTBAgency/WebsiteDiagnova", label: "View on GitHub" },
+    ],
+    gallery: [
+      { src: "/image/diagnova/d-home-2.jpg", caption: "Landing page" },
+      { phones: ["/image/diagnova/m-home.jpg", "/image/diagnova/m-nova-ai.jpg"], caption: "Mobile site" },
+      { src: "/image/diagnova/d-platform.jpg", caption: "Platform" },
+      { src: "/image/diagnova/d-platform-2.jpg", caption: "Platform features" },
+      { src: "/image/diagnova/d-modules.jpg", caption: "Modules" },
+      { src: "/image/diagnova/d-modules-2.jpg", caption: "Module architecture" },
+      { phones: ["/image/diagnova/m-platform.jpg", "/image/diagnova/m-request-demo.jpg"], caption: "Platform & demo on mobile" },
+      { src: "/image/diagnova/d-nova-ai.jpg", caption: "Nova AI" },
+      { src: "/image/diagnova/d-nova-ai-2.jpg", caption: "Nova AI workflow" },
+      { src: "/image/diagnova/d-solutions-2.jpg", caption: "Solutions by facility tier" },
+      { src: "/image/diagnova/d-request-demo.jpg", caption: "Request demo form" },
+    ],
+  },
+  {
+    id: "portal-gas",
+    color: "#2f7bff",
+    type: "development",
+    title: "Portal Gas",
+    subtitle: "Internal Operations Portal",
+    kicker: "Nusantara Regas · Internal System",
+    badge: "My role · Full rebuild",
+    category: "Full-Stack Web Development",
+    year: "2026",
+    date: "2026 (rebuild of a 2018 system)",
+    tags: ["full-stack", "asp.net core", "sql server"],
+    image: "/image/nr/portal-gas.jpg",
+    tools: ["ASP.NET Core 8 MVC", "Entity Framework Core 8", "SQL Server", "ASP.NET Core Identity", "MailKit", "PDF export", "Docker"],
+    toolsLabel: "Stack",
+    description:
+      "Portal internal Nusantara Regas untuk operasional harian: pelaporan NOC, tindak lanjut AMAN, pelaporan HSSE, approval, katalog layanan IT, struktur organisasi, hingga berita dan media.",
+    overview:
+      "Sistem ini awalnya dibangun tahun 2018 dan sudah lama tidak diperbarui. Saya yang membangun ulang (rebuild) sistemnya ke ASP.NET Core 8 dengan tampilan, alur, dan modul yang diperbarui.",
+    challenge:
+      "Sistem lama sudah tertinggal: tampilan tidak konsisten, banyak modul yang tidak terpakai, dan alur approval serta pelaporan sulit dipantau oleh manajemen.",
+    process:
+      "Memetakan modul yang masih dipakai → membangun ulang dengan ASP.NET Core 8 + EF Core → merapikan role (satu role per akun, SuperAdmin) → mendesain ulang login, sidebar, dan dashboard → menambahkan laporan, chart, dan export PDF → menulis unit test untuk modul utama.",
+    solution:
+      "Satu portal dengan navigasi yang dikelompokkan, manajemen user berbasis role, peta struktur organisasi yang bisa dicari dan diekspor ke PDF A3, laporan NOC dengan chart dan filter tanggal, serta antrean email notifikasi yang bisa dipantau.",
+    result:
+      "Portal yang lebih modern dan konsisten untuk tim operasional, supervisor, dan manajemen, dengan alur pelaporan dan approval yang terpusat di satu tempat.",
+    deliverablesLabel: "Features",
+    deliverables: [
+      "NOC reporting & analytics",
+      "AMAN action tracking",
+      "Role-based access",
+      "Organization chart + PDF",
+      "IT service catalog",
+      "Email notification queue",
+      "Dashboards & charts",
+      "News & media",
+    ],
+  },
+  {
+    id: "nr-csr",
+    color: "#f0386b",
+    type: "development",
+    title: "NR-CSR",
+    subtitle: "CSR Management System",
+    kicker: "Nusantara Regas · Internal System",
+    badge: "My role · Workflow & build",
+    category: "Full-Stack Web Development",
+    year: "2026",
+    date: "Jan – Nov 2026",
+    tags: ["full-stack", "laravel", "postgresql"],
+    image: "/image/nr/nr-csr.jpg",
+    tools: ["Laravel 8", "PostgreSQL", "Blade + jQuery", "Highcharts", "LDAP + email OTP", "Excel export", "Docker"],
+    toolsLabel: "Stack",
+    description:
+      "Sistem manajemen Corporate Social Responsibility (CSR) Nusantara Regas: pengajuan proposal, evaluasi kelayakan, approval bertingkat, anggaran dan program kerja, sampai pembayaran dan laporan.",
+    overview:
+      "Saya menyusun alur sistem sesuai kebutuhan client, memangkas bagian-bagian yang tidak terpakai, membuat chart untuk dashboard, lalu membangun alur tersebut ke dalam aplikasi.",
+    challenge:
+      "Aplikasi CSR yang ada terlalu banyak fitur yang tidak dipakai, sementara alur yang diinginkan client (dari proposal masuk sampai dibayar) belum tergambar jelas di sistem.",
+    process:
+      "Memetakan alur yang diinginkan client → memangkas modul yang tidak terpakai → membangun alur proposal, evaluasi, survei, dan approval → membuat chart dashboard dengan Highcharts → menulis panduan penggunaan di dalam aplikasi.",
+    solution:
+      "Proposal bergerak dari pengajuan, kelayakan, evaluasi, survei, sampai approval sesuai level jabatan. Anggaran dan program kerja terhubung ke proposal yang disetujui, dan dashboard menampilkan ringkasan per sektor dan jenis bantuan.",
+    result:
+      "Alur CSR yang sesuai kebutuhan client dan lebih ringkas, dengan dashboard chart untuk pemantauan dan panduan penggunaan yang bisa dibuka langsung dari aplikasi.",
+    deliverablesLabel: "Features",
+    deliverables: [
+      "Proposal intake",
+      "Eligibility & evaluation",
+      "Multi-level approval",
+      "Budget & work program",
+      "Payment tracking",
+      "Dashboard charts",
+      "Excel reports",
+      "In-app user guide",
+    ],
+  },
+  {
+    id: "aksara-champion",
+    color: "#3b4cf5",
+    type: "development",
+    title: "Aksara Champion",
+    subtitle: "National Online Olympiad Platform",
+    kicker: "Client project · Online Olympiad",
+    badge: "My role · Frontend + backend support",
+    category: "Full-Stack Web Development",
+    year: "2026",
+    date: "Dec 2026",
+    tags: ["frontend", "next.js", "prisma"],
+    image: "/image/aksara/d-home.jpg",
+    tools: ["Next.js + React", "TypeScript", "Tailwind CSS", "Prisma + PostgreSQL", "TanStack Query", "GSAP + Motion", "BullMQ + Redis", "Resend"],
+    toolsLabel: "Stack",
+    description:
+      "Platform olimpiade online untuk jenjang SD/MI, SMP/MTs, SMA/SMK, dan Perguruan Tinggi: pendaftaran event, pembayaran, ujian online, leaderboard, sertifikat, hingga panel admin untuk bank soal dan penilaian.",
+    overview:
+      "Saya membangun sistemnya dari awal di sisi frontend, sekaligus membantu sebagian pekerjaan backend.",
+    challenge:
+      "Satu platform harus melayani peserta dari empat jenjang berbeda, dari mendaftar dan membayar sampai mengerjakan ujian dan mengunduh sertifikat, sementara admin perlu mengelola event, soal, dan penilaian dalam satu tempat.",
+    process:
+      "Menyusun struktur halaman peserta dan admin → landing page dan alur daftar/masuk → halaman event, pembayaran, ujian, hasil, dan pembahasan → panel admin (event, jenjang, mapel, bank soal, penilaian, ranking, sertifikat) → integrasi API dan data dengan TanStack Query.",
+    solution:
+      "Peserta memilih jenjang dan mapel, mendaftar event, membayar, lalu mengerjakan ujian dengan timer. Hasil, pembahasan, leaderboard, poin loyalti, dan sertifikat (yang bisa diverifikasi publik) tersedia di dashboard peserta.",
+    result:
+      "Platform olimpiade yang siap dipakai peserta dari berbagai jenjang, dengan tampilan rapi di desktop dan HP serta panel admin yang lengkap.",
+    deliverablesLabel: "Features",
+    deliverables: [
+      "Landing page (ID / EN)",
+      "Sign up & login",
+      "Event registration",
+      "Payment proof",
+      "Online exam + timer",
+      "Leaderboard & ranking",
+      "Certificates + verification",
+      "Question bank",
+      "Admin panel",
+    ],
+    links: [
+      { href: "https://aksara-phi.vercel.app/", label: "Visit website" },
+      { href: "https://github.com/aksarachampion/Olimpiade", label: "View on GitHub" },
+    ],
+    gallery: [
+      { src: "/image/aksara/d-home-2.jpg", caption: "Features section" },
+      { phones: ["/image/aksara/m-home.jpg", "/image/aksara/m-register.jpg"], caption: "Mobile site" },
+      { src: "/image/aksara/d-user-dashboard.jpg", caption: "Participant dashboard" },
+      { src: "/image/aksara/d-pilih-event.jpg", caption: "Event registration & exam schedule" },
+      { src: "/image/aksara/d-verifikasi-sertifikat.jpg", caption: "Certificate verification" },
+    ],
+  },
   {
     id: "mention",
     color: "#ffe500",
@@ -212,6 +401,97 @@ export const projects = [
       { src: "/image/spmb/d-upload.jpg", caption: "Document upload" },
       { src: "/image/spmb/d-login.jpg", caption: "Login page" },
     ],
+  },
+  {
+    id: "inventory",
+    color: "#16b98a",
+    type: "development",
+    title: "Inventory System",
+    subtitle: "Spare-Part Inventory & Approval",
+    kicker: "Nusantara Regas · Internal System",
+    badge: "My role · Redesign",
+    category: "UI Redesign & Web Development",
+    year: "2026",
+    date: "2026",
+    tags: ["redesign", "laravel", "sql server"],
+    image: "/image/nr/inventory.jpg",
+    tools: ["Laravel 9", "SQL Server", "Blade", "Custom CSS design system", "Active Directory sign-in", "Excel & PDF export"],
+    toolsLabel: "Stack",
+    description:
+      "Sistem inventory spare part lintas departemen Nusantara Regas: barang masuk (FTB) dan keluar (FKB), approval bertingkat dengan tanda tangan, riwayat pergerakan stok, dan laporan Excel.",
+    overview:
+      "Peran saya di project ini adalah mendesain ulang tampilan sistem, ditambah sedikit perubahan pada alur approval.",
+    challenge:
+      "Tampilan lama kurang konsisten dan sulit dipakai, padahal pengguna dari berbagai role (user, admin, head, procurement) setiap hari bekerja dengan antrean approval di sistem ini.",
+    process:
+      "Meninjau halaman dan alur yang ada → menyusun design system (warna, komponen, layout) → menerapkan tampilan baru ke halaman inventory, form, dan approval → menyesuaikan sebagian langkah approval.",
+    solution:
+      "Tampilan baru yang konsisten di seluruh halaman: landing inventory dengan pencarian lintas kategori, form barang masuk/keluar yang lebih jelas, dan notifikasi antrean approval di topbar.",
+    result:
+      "Sistem yang lebih nyaman dipakai sehari-hari tanpa mengubah cara kerja inti yang sudah berjalan.",
+    deliverablesLabel: "Scope",
+    deliverables: [
+      "UI redesign",
+      "Design system",
+      "Inventory landing & search",
+      "Stock in / out forms",
+      "Approval flow adjustments",
+      "Approval notifications",
+    ],
+  },
+  {
+    id: "ptw-online",
+    color: "#f5a524",
+    type: "development",
+    title: "PTW Online",
+    subtitle: "Digital Permit to Work",
+    kicker: "Nusantara Regas · Internal System",
+    badge: "My role · QA & dev support",
+    category: "QA & Development Support",
+    year: "2026",
+    date: "Aug – Oct 2026",
+    tags: ["qa", "angular", "asp.net core"],
+    image: "/image/nr/ptw-online.jpg",
+    tools: ["Angular", "ASP.NET Core", "SQL Server", "Docker"],
+    toolsLabel: "Stack",
+    description:
+      "Sistem Permit to Work (PTW) digital untuk pengajuan, validasi HSE, review wilayah, approval, dan penerbitan izin kerja, lengkap dengan paket cetak resmi.",
+    overview:
+      "Saya berperan sebagai development support: mengecek dan mengecek ulang fitur, menemukan kesalahan, lalu memperbaiki bug-bug kecil yang ditemukan.",
+    challenge:
+      "Alur izin kerja punya banyak tahap dan role (Sponsor, PIC HSE, SO/Officer, Manager), sehingga setiap perubahan perlu dicek agar tidak merusak tahap lain.",
+    process:
+      "Menguji alur pengajuan sampai penerbitan per role → mencatat temuan → memperbaiki bug kecil di tampilan maupun logika → mengecek ulang setelah perbaikan.",
+    result:
+      "Membantu tim menjaga kualitas aplikasi menjelang pemakaian, dengan bug kecil yang tertangani lebih cepat.",
+    deliverablesLabel: "Scope",
+    deliverables: ["Feature testing", "Re-testing after fixes", "Minor bug fixes", "Dev support"],
+  },
+  {
+    id: "rasci-stk",
+    color: "#9b6bff",
+    type: "development",
+    title: "RASCI STK",
+    subtitle: "RASCI & STK Document System",
+    kicker: "Nusantara Regas · Internal System",
+    badge: "My role · Testing & fixes",
+    category: "QA & Development Support",
+    year: "2026",
+    date: "2026",
+    tags: ["testing", "blazor", ".net"],
+    image: "/image/nr/rasci-stk.jpg",
+    tools: ["Blazor WebAssembly", ".NET 8", "SQL Server", "DOCX → PDF generation", "AI features"],
+    toolsLabel: "Stack",
+    description:
+      "Aplikasi untuk mengelola hierarki RASCI dan menyusun dokumen STK (Sistem Tata Kerja) seperti TKO dan pedoman, dengan fitur AI di dalamnya serta pembuatan dokumen Word/PDF dari template.",
+    overview:
+      "Saya ditugaskan untuk testing aplikasi, termasuk fitur AI-nya, dan memperbaiki hal-hal kecil yang ditemukan.",
+    process:
+      "Menguji alur RASCI dan pembuatan dokumen STK → mencoba fitur AI dengan berbagai skenario → melaporkan temuan → memperbaiki bug kecil.",
+    result:
+      "Membantu memastikan alur pembuatan dokumen dan fitur AI berjalan sesuai harapan sebelum dipakai pengguna.",
+    deliverablesLabel: "Scope",
+    deliverables: ["Functional testing", "AI feature testing", "Bug reports", "Minor fixes"],
   },
   {
     id: "wedding",
@@ -452,26 +732,6 @@ export const projects = [
       { src: "/image/iot/d-login.jpg", caption: "Login" },
     ],
   },
-
-  // ---------------------------------------------------------------------------
-  // DUMMY: tempat untuk project web yang belum dimasukkan.
-  // Ganti judul, tahun, tags, gambar, deskripsi, dan link GitHub dengan data asli,
-  // atau hapus yang tidak dipakai. Selama `image` kosong, kartu menampilkan judul.
-  // ---------------------------------------------------------------------------
-  ...[1, 2, 3, 4].map((n) => ({
-    id: `dummy-${n}`,
-    color: "#2147ff",
-    type: "development",
-    dummy: true,
-    title: `Project Dummy ${String(n).padStart(2, "0")}`,
-    category: "Web Development",
-    year: "2026",
-    date: "2026",
-    tags: ["frontend", "react"],
-    image: "",
-    tools: "React, Tailwind, VS Code",
-    description: "Data dummy — ganti dengan deskripsi project asli.",
-  })),
 ];
 
 // Semua video, tampil berurutan di section PLAY REEL (setelah hero).

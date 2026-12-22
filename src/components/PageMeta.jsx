@@ -7,7 +7,7 @@ const PageMeta = ({ light = false, className = "" }) => {
         light ? "text-neutral-400" : "text-neutral-600"
       } ${className}`}
     >
-      <span>TECH ENTHUSIAST</span>
+      <span>JUNIOR FULL-STACK DEVELOPER</span>
       <span>09 FEB 2026</span>
     </div>
   );
