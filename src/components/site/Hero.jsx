@@ -63,7 +63,10 @@ export default function Hero() {
             </p>
           </div>
 
-          <h1 className="max-w-[14ch] text-[13.5vw] font-semibold leading-[0.88] tracking-[-0.045em] md:text-[9.5vw] lg:text-[8.6vw]">
+          {/* Ukuran ikut lebar layar, tapi dibatasi tinggi layar (svh) supaya di
+              layar pendek (mis. laptop dengan scaling 125%) judul tidak menimpa
+              daftar role di bawahnya. */}
+          <h1 className="max-w-[14ch] text-[min(13.5vw,12svh)] font-semibold leading-[0.88] tracking-[-0.045em] md:text-[min(9.5vw,14svh)] lg:text-[min(8.6vw,14svh)]">
             {words.map((w, i) => (
               <span key={w} className="-mb-[0.14em] block overflow-hidden pb-[0.14em]">
                 <motion.span
