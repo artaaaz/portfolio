@@ -100,7 +100,7 @@ const Footer = () => {
               {/* Separated Secondary Action: DOWNLOAD CV */}
               <div className="pt-6 mt-6 border-t border-neutral-200">
                 <a
-                  href="/image/CV ARTHA.pdf"
+                  href="/image/CV-Erlangga-Artha-Web-Developer.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center justify-between py-5 md:py-6 text-lg sm:text-xl md:text-2xl font-bold uppercase tracking-tight text-[#1a1a1a] transition-all duration-300 hover:text-[#2147ff] hover:pl-2 border-b border-neutral-200"

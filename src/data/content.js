@@ -8,7 +8,7 @@ export const profile = {
   phone: "088293657753",
   phoneHref: "tel:+6288293657753",
   location: "Bogor, West Java",
-  cv: "/image/CV ARTHA.pdf",
+  cv: "/image/CV-Erlangga-Artha-Web-Developer.pdf",
   photo: "/image/artha.png",
   intro:
     "I'm a junior full-stack developer who builds web apps end to end — from the interface in Figma to React frontends and Laravel backends. Clean code, responsive layouts, products that actually work.",
